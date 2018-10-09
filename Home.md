@@ -1,1 +1,1 @@
-Welcome to the Twitch-Python wiki!
+`pip install twitch-python`
