@@ -1,0 +1,1 @@
+`pip install twitch-python`
