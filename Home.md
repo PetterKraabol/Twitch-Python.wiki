@@ -7,7 +7,8 @@ import twitch
 
 # Twitch API
 
-helix = twitch.Helix('client-id')
+# Helix API with caching enabled
+helix = twitch.Helix('client-id', use_cache=True)
 
 for user, videos in helix.users(['sodapoppin', 'reckful']).videos(first=5):
     for video, comments in videos.comments():
