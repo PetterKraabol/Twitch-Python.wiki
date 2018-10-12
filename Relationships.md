@@ -6,11 +6,11 @@
 ```python
 # Twitch API
 
-videos: helix.Videos = helix.user('zarlach').videos()
+videos = helix.user('zarlach').videos()
 
 video, comments = helix.user('zarlach').videos().comments()
 
-comments: v5.Comments = helix.video(112233).comments()
+comments = helix.video(112233).comments()
 ```
 
 ```python
