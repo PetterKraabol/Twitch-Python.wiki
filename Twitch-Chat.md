@@ -7,7 +7,7 @@
 import twitch
 
 
-def handle_message(message: twitch.chat.Message):
+def handle_message(message: twitch.chat.Message) -> None:
     # print(message.channel, message.sender, message.text)
     user: twitch.helix.User = message.user()
 
